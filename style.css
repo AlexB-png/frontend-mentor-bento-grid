@@ -23,11 +23,17 @@ body {
   display: grid;
   grid-template-columns: repeat(4, 3fr);
   grid-template-rows: repeat(12, 3fr);
-  gap: 10px;
+  gap: 2vw;
   height: 150vh;
   width: 100%;
 
   padding: 0;
+
+  @media (max-width: 768px) {
+    display: flex;
+    flex-direction: column;
+    height:auto;
+  }
 }
 
 .center {
@@ -50,10 +56,25 @@ body {
 .createImage {
   width: 15vw;
   padding-top: 2vw;
+
+  @media (max-width: 768px) {
+    width: 55vw;
+    padding-right: 25vw;
+  }
 }
 
 .createContent {
   font-size: 43px;
+
+  @media (max-width: 768px) {
+    font-size: 9vw;
+  }
+}
+
+.createContentTextDiv {
+  @media (max-width: 768px) {
+    padding-left: 4vw;
+  }
 }
 
 .contentQuicker {
@@ -64,6 +85,12 @@ body {
 
   display: flex;
   flex-direction: column;
+
+  @media (max-width: 768px) {
+    height: 40vh;
+
+    flex-direction: column;
+  }
 }
 
 .contentAI {
@@ -73,19 +100,41 @@ body {
 
   display: flex;
   flex-direction: column;
+
+  @media (max-width: 768px) {
+    height: 50vh;
+    display: block;
+  }
+}
+
+.aiTextDiv {
+  @media (max-width: 768px) {
+    padding-top: 3vh;
+    padding-left: 6vw;
+  }
 }
 
 .aiText {
-  font-size: 55px;
+  font-size: clamp(35px,3vw,55px);
   line-height: 1;
 }
 
 .aiImagePad {
   padding-top: 4vw;
+
+  @media (max-width: 768px) {
+    padding-top: 3vh;
+    padding-left: 4vw;
+  }
 }
 
 .aiImage {
   width: 15vw;
+
+  
+  @media (max-width: 768px) {
+    width: 70vw;
+  }
 }
 
 .socialMediaFaster {
@@ -99,11 +148,22 @@ body {
   flex-direction: column;
 
   text-align: center;
+
+  @media (max-width: 768px) {
+    height: 40vh;
+    border-radius: 20px;
+  }
 }
 
 .socialMediaFasterText {
-  font-size: 68px;
+  font-size: clamp(60px,3vw,68px);
   color: white;
+
+  
+  @media (max-width: 768px) {
+    line-height: 1;
+    font-size: clamp(40px,3vw,55px);
+  }
 }
 
 .italic {
@@ -116,6 +176,10 @@ body {
 
 .fiveStars {
   width: 13vw;
+
+  @media (max-width: 768px) {
+    width: 50vw;
+  }
 }
 
 .Reviews {
@@ -134,14 +198,24 @@ body {
   grid-column: 2;
   grid-row: 5 / 9;
   background-color: hsl(0, 0%, 100%);
+
+  @media (max-width: 768px) {
+    border-radius: 20px;
+    height: 40vw;
+  }
 }
 
 .manageText {
-  font-size: 41px;
+  font-size: clamp(23px,3vw,48px);
+  line-height: 1.15;
 }
 
 .manageAccountsImg {
   width: 21vw;
+
+  @media (max-width: 768px) {
+    width: 80vw;
+  }
 }
 
 .audienceGrowth {
@@ -152,6 +226,10 @@ body {
 
   display: flex;
   flex-direction: column;
+
+  @media (max-width: 768px) {
+    height: 40vh;
+  }
 }
 
 .percentageText {
@@ -164,16 +242,199 @@ body {
   font-size: 21px;
   padding-left: 2vw;
   padding-top: 2vh;
+
+  @media (max-width: 768px) {
+    font-size: 6vw;
+  }
+}
+
+.audienceImageDiv {
+  
+  padding-top: 10vh;
+  padding-left: 2vw;
+
+  @media (max-width: 768px) {
+    padding-top: 3vh;
+    padding-left: 4vw;
+  }
 }
 
 .audienceImage {
   width: 15vw;
+
+  @media (max-width: 768px) {
+    width: 50vw;
+  }
 }
 
 .postingSchedule {
   grid-column: 3;
   grid-row: 5 / 9;
 
+  flex-direction: column;
 
   background-color: hsl(39, 100%, 71%);
+
+  overflow: hidden;
+  
+  @media (max-width: 768px) {
+    height: 30vh;
+    position: relative;
+  }
+}
+
+.postingImage {
+  width: 15vw;
+  padding-top: 1vh;
+
+  @media (max-width: 768px) {
+    width: 38vw;
+    border-radius: 0;
+
+    position: absolute;
+    bottom: 0;
+  }
+}
+
+.postingText {
+  font-size: 3vw;
+  padding-left: 2vw;
+  padding-top: 3vh;
+
+  line-height: 1.2;
+
+  @media (max-width: 768px) {
+    font-size: 8vw;
+    line-height: 1;
+  }
+}
+
+.postingImageCenter {
+  display: flex;
+  justify-content: center;
+  
+  @media (max-width: 768px) {
+    justify-content: left;
+    padding-left: 4vw;
+  }
+}
+
+.scheduleSocial {
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  grid-column: 4;
+  grid-row: 1 / 9;
+
+  background-color: hsl(254, 88%, 90%);
+
+  @media (max-width: 768px) {
+    height: 70vh;
+  }
+}
+
+.scheduleTextDiv {
+  
+  padding-left: 2vw;
+  padding-top: 8vh;
+
+  @media (max-width: 768px) {
+    padding-left: 0;
+    padding-top: 6vh;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.scheduleText {
+  font-size: 2.2vw;
+  line-height: 0.9;
+
+  @media (max-width: 768px) {
+    font-size: 7vw;
+  }
+}
+
+.scheduleImage {
+  width: 28vw;
+
+  @media (max-width: 768px) {
+    width:80vw;
+  }
+}
+
+.scheduleImageDiv {
+  padding-top: 4vh;
+  padding-left: 4vw;
+
+  @media (max-width: 768px) {
+    display: flex;
+    justify-content: center;
+    padding-top: 5vw;
+    padding-left: 0;
+  }
+}
+
+.scheduleOptimise {
+  padding-left: 2vw;
+  font-size: 1.7vw;
+
+  @media (max-width: 768px) {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+    font-size: 5vw;
+
+    padding-top: 5vh;
+  }
+}
+
+.growFollowers {
+  grid-column: 3 / 5;
+  grid-row: 9 / 13;
+  
+  display: flex;
+  flex-direction: row;
+
+  background-color: hsl(256, 67%, 59%);
+
+  @media (max-width: 768px) {
+    height: 60vh;
+    
+    flex-direction: column;
+  }
+}
+
+.growImage {
+  width: 21vw;
+
+  @media (max-width: 768px) {
+    width: 62vw;
+  }
+}
+
+.growImageDiv {
+  padding: 2rem;
+
+  @media (max-width: 768px) {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+.followersGrowText {
+  color: white;
+  font-size: 2vw;
+
+  @media (max-width: 768px) {
+    font-size: 10vw;
+    text-align: center;
+  }
+}
+
+.followerTextDiv {
+  padding-right: 2vw;
 }
